@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BARBERSHOP — чоловічі, жіночі та дитячі стрижки</title>
+    
+    <meta name="description" content="Професійні чоловічі, жіночі та дитячі стрижки. Стиль, якість і турбота про кожного клієнта. Записуйтеся до BARBERSHOP!">
+
+    <meta property="og:title" content="BARBERSHOP">
+    <meta property="og:description" content="Професійні чоловічі, жіночі та дитячі стрижки.">
+    <meta property="og:type" content="website">
+    <meta property="og:image:alt" content="Професійна чоловіча стрижка BARBERSHOP">
+    <meta property="og:locale" content="uk_UA">
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            BARBERSHOP
+        </div>
+
+        <nav>
+            <a href="#services">Послуги</a>
+            <a href="#about">Про нас</a>
+            <a href="#gallery">Галерея</a>
+            <a href="#contact">Контакти</a>
+        </nav>
+
+        <a href="#contact" class="header-button">
+            Записатися
+        </a>
+    </header>
+
+    <main class="site-layout">
+
+    <section class="hero" id="hero">
+
+        <h1>Стильна стрижка у вашому місті</h1>
+
+        <p>
+            Професійні стрижки, стиль та якісний сервіс
+        </p>
+
+        <a href="#contact" class="hero-button">
+            Записатися
+        </a>  
+
+    </section>
+
+    <section class="services" id="services">
+
+    <h2>Наші послуги</h2>
+
+    <div class="services-card">
+
+        <div class="service-card">
+            <h3>Чоловіча стрижка</h3>
+            <p>Стильна та акуратна стрижка</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Жіноча стрижка</h3>
+            <p>Сучасна стрижка та професійна укладка</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Дитяча стрижка</h3>
+            <p>Акуратна стрижка для дітей</p>
+        </div>
+
+    </div>
+
+</section>
+    
+    <section class="about" id="about">
+
+        <h2>Про нас</h2>
+
+        <p>
+            Ми створюємо сучасні образи та дбаємо про кожного клієнта.
+            Працюємо з якісними інструментами та приділяємо увагу деталям.
+        </p>
+
+        <img src="images/men-1.jpg" alt="Наш барбершоп">
+
+    </section>
+
+    <section class="gallery" id="gallery">
+
+        <h2>Наші роботи</h2>
+
+        <div class="gallery-item">
+    <img src="images/men-1.jpg"
+         alt="Чоловіча стрижка"
+         loading="lazy"
+         decoding="async"
+         width="1260"
+         height="709">
+</div>
+
+<div class="gallery-item">
+    <img src="images/men-2.jpg"
+         alt="Чоловіча стрижка"
+         loading="lazy"
+         decoding="async"
+         width="1200"
+         height="800">
+</div>
+
+<div class="gallery-item">
+    <img src="images/women-1.jpg"
+         alt="Жіноча стрижка"
+         loading="lazy"
+         decoding="async"
+         width="1280"
+         height="720">
+</div>
+
+<div class="gallery-item">
+    <img src="images/women-2.jpg"
+         alt="Жіноча стрижка"
+         loading="lazy"
+         decoding="async"
+         width="750"
+         height="600">
+</div>
+
+<div class="gallery-item">
+    <img src="images/kids-1.jpg"
+         alt="Дитяча стрижка"
+         loading="lazy"
+         decoding="async"
+         width="1421"
+         height="624">
+</div>
+
+<div class="gallery-item">
+    <img src="images/kids-2.jpg"
+         alt="Дитяча стрижка"
+         loading="lazy"
+         decoding="async"
+         width="738"
+         height="668">
+</div>
+
+    </section>
+
+    <section class="contact" id="contact">
+
+        <h2>Запишіться до нас</h2>
+
+        <p>Телефон: +47 123 45 678</p>
+        <p>Адреса: Центральна вулиця, 10</p>
+
+        <form
+            id="bookingForm"
+            action="https://formsubmit.co/882c705179d1e653bb7c26bad2fd10c2"
+            method="POST"
+        >
+
+        <input type="hidden" name="_subject" value="Нова заявка BARBERSHOP">
+
+
+    <input
+        id="clientName"
+        name="name"
+        type="text"
+        placeholder="Ваше ім'я"
+        required
+        autocomplete="name"
+    >
+
+    <input
+        id="clientPhone"
+        name="phone"
+        type="tel"
+        placeholder="Ваш телефон"
+        required
+        autocomplete="tel" inputmode="numeric"
+    >
+
+    <button type="submit">Записатися</button>
+
+    </form>
+ 
+    </section>
+    
+    </main>   
+
+    <footer>
+
+        <p>© 2026 BARBERSHOP. Усі права захищені.</p>
+
+    </footer>
+
+    <script src="script.js" defer></script>
+
+    </body>
+    </html>
+
