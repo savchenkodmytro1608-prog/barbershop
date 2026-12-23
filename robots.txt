@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://savchenkodmytro1608-prog.github.io/barbershop/sitemap.xml
